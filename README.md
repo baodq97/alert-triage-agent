@@ -482,3 +482,7 @@ a thin adapter loop, not a core change.
 | README + `.env.example` + `pyproject.toml` | This file; repo root |
 | No secrets in repo | `.gitignore` covers `runs/`, `.env`, `.memory/`; `.env.example` has only placeholders |
 | Single-command run | `make run` |
+
+## License
+
+[MIT](LICENSE) © 2026 Bao Do.
